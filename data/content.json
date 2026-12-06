@@ -1,1 +1,130 @@
-{}
+{
+  "profile": {
+    "name": "Bakhtiar Ahamed Fahim",
+    "shortName": "Fahim",
+    "headline": "Network analyst, cybersecurity educator and autonomous systems enthusiast.",
+    "heroTitle": "BEYOND THE NETWORK.",
+    "intro": "I explore what connects our world, what protects it, and what we can build next.",
+    "aboutLead": "I like working where infrastructure, security and innovation meet.",
+    "about": "My experience spans networking, cybersecurity, teaching, IT support, content strategy and robotics research. I currently serve as an Associate Faculty Member in the Networking & Cyber Security Department at Creative IT Institute, where I teach, coordinate events and manage Cyber Nexus Community.",
+    "education": "BSc in Computer Science & Engineering · United International University",
+    "location": "Dhaka, Bangladesh",
+    "email": "mohammadbakhtiarfahim@gmail.com",
+    "phone": "+8801981788524",
+    "photo": "/fahim-profile.webp",
+    "availability": "Open to ideas & collaboration"
+  },
+  "skills": [
+    {
+      "category": "Infrastructure",
+      "title": "Network Engineering",
+      "description": "Cisco, MikroTik, GNS3, router and switch management, PuTTY, Winbox and network troubleshooting."
+    },
+    {
+      "category": "Defence & Testing",
+      "title": "Cybersecurity",
+      "description": "Nmap, Nessus, Burp Suite, Metasploit, Ettercap and Wireshark for security learning and analysis."
+    },
+    {
+      "category": "Systems",
+      "title": "Linux & IT Operations",
+      "description": "Windows and Linux environments, IT support, system administration and troubleshooting."
+    },
+    {
+      "category": "Development",
+      "title": "Code & Web",
+      "description": "C, Python, Java (OOP), HTML, CSS and Bootstrap."
+    },
+    {
+      "category": "Robotics",
+      "title": "Autonomous Systems",
+      "description": "ROS 2 environment, rover operations and research into autonomous systems and object detection."
+    },
+    {
+      "category": "People & Ideas",
+      "title": "Teaching & Research",
+      "description": "Technical instruction, research, content scripting, communication and community event management."
+    }
+  ],
+  "projects": [
+    {
+      "title": "UIU Mars Rover Team",
+      "description": "Autonomous Sub-Team Member (Oct 2025–Present). Contributed to autonomous systems and object-detection research for rover operations. The team achieved 3rd place globally and 1st place in Asia at URC.",
+      "category": "Robotics"
+    },
+    {
+      "title": "Cyber Nexus Community",
+      "description": "Manage the cybersecurity community, coordinate departmental and community events, research new field strategies, and create podcast and educational video content.",
+      "category": "Community"
+    },
+    {
+      "title": "Syphon BD",
+      "description": "Co-Founder & IT Advisor (Feb 2024–Jul 2026). Worked on digital marketing strategy, audience-focused content, research, scripting and Adobe-based content creation.",
+      "category": "Content"
+    },
+    {
+      "title": "Iventure Solutions",
+      "description": "Customer Support Executive (Nov–Dec 2024). Responded to customer queries via chat and email, managed CRM records and maintained 95% customer satisfaction.",
+      "category": "Professional"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Associate Faculty Member",
+      "organization": "Creative IT Institute · Networking & Cyber Security",
+      "period": "Feb 2026 — Present",
+      "description": "Teaching, community management, events, research and technical content."
+    },
+    {
+      "role": "Co-Founder & IT Advisor",
+      "organization": "Syphon BD",
+      "period": "Feb 2024 — Jul 2026",
+      "description": "Content strategy, digital marketing, research and production."
+    },
+    {
+      "role": "Customer Support Executive",
+      "organization": "Iventure Solutions Pvt. Ltd.",
+      "period": "Nov 2024 — Dec 2024",
+      "description": "Customer communication, CRM records and service support."
+    },
+    {
+      "role": "Autonomous Sub-Team Member",
+      "organization": "UIU Mars Rover Team",
+      "period": "Oct 2025 — Present",
+      "description": "Autonomous systems and object-detection research."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Cisco Certified Network Associate",
+      "year": "2026"
+    },
+    {
+      "name": "NSDA Level 3 IT Support",
+      "year": "2026"
+    },
+    {
+      "name": "NSDA Level 4 Penetration Testing",
+      "year": "2026"
+    },
+    {
+      "name": "IT Infrastructure & Cybersecurity Diploma",
+      "year": "2025"
+    },
+    {
+      "name": "Red Hat Certified System Administrator",
+      "year": "2025"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "urc-asia",
+      "title": "1st Place in Asia — University Rover Challenge",
+      "date": "2025",
+      "description": "UIU Mars Rover Team achievement. Contributed as an Autonomous Sub-Team Member, working on autonomous systems and object-detection research for rover operations.",
+      "image": "",
+      "alt": "UIU Mars Rover Team achievement"
+    }
+  ],
+  "blogs": []
+}
